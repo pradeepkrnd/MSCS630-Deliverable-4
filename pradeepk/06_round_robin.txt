@@ -1,0 +1,30 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ schedule rr 2
+[t= 0.00] ROUND ROBIN quantum=2; ready queue=FIFO
+[t= 0.00] ARRIVE P1 -> ready queue
+[t= 0.00] ARRIVE P2 -> ready queue
+[t= 0.00] DISPATCH P1 remaining=5.00; ready=['P2']
+[t= 2.00] ARRIVE P3 -> ready queue
+[t= 2.00] QUANTUM EXPIRED P1 remaining=3.00; requeue -> ['P2', 'P3', 'P1']
+[t= 2.00] DISPATCH P2 remaining=3.00; ready=['P3', 'P1']
+[t= 4.00] QUANTUM EXPIRED P2 remaining=1.00; requeue -> ['P3', 'P1', 'P2']
+[t= 4.00] DISPATCH P3 remaining=2.00; ready=['P1', 'P2']
+[t= 6.00] COMPLETE P3; remove from queue
+[t= 6.00] DISPATCH P1 remaining=3.00; ready=['P2']
+[t= 8.00] QUANTUM EXPIRED P1 remaining=1.00; requeue -> ['P2', 'P1']
+[t= 8.00] DISPATCH P2 remaining=1.00; ready=['P1']
+[t= 9.00] COMPLETE P2; remove from queue
+[t= 9.00] DISPATCH P1 remaining=1.00; ready=[]
+[t=10.00] COMPLETE P1; remove from queue
+
+PID   ARR   CPU  PRI  FIRST  FINISH   WAIT   TURN  RESP
+P1     0.0   5.0    3   0.00   10.00   5.00  10.00  0.00
+P2     0.0   3.0    2   2.00    9.00   6.00   9.00  2.00
+P3     1.0   2.0    1   4.00    6.00   3.00   5.00  3.00
+AVERAGES: waiting=4.67 turnaround=8.00 response=1.67 simulated-time-units
+FORMULAS: turnaround=completion-arrival; waiting=turnaround-CPU; response=first-start-arrival
+pradeepk:/home/pradeepk$ exit

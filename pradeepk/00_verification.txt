@@ -1,0 +1,28 @@
+test_demand_allocation_release_and_frame_reuse (test_deliverable3.PagingTests.test_demand_allocation_release_and_frame_reuse) ... ok
+test_fifo_hits_do_not_move_victims (test_deliverable3.PagingTests.test_fifo_hits_do_not_move_victims) ... ok
+test_invalid_requests_leave_state_intact (test_deliverable3.PagingTests.test_invalid_requests_leave_state_intact) ... ok
+test_lru_does_not_always_outperform_fifo (test_deliverable3.PagingTests.test_lru_does_not_always_outperform_fifo) ... ok
+test_lru_hits_refresh_victim_order (test_deliverable3.PagingTests.test_lru_hits_refresh_victim_order) ... ok
+test_single_frame_cross_process_replacement (test_deliverable3.PagingTests.test_single_frame_cross_process_replacement) ... ok
+test_full_buffer_demonstration (test_deliverable3.SynchronizationTests.test_full_buffer_demonstration) ... ok
+test_invalid_configuration (test_deliverable3.SynchronizationTests.test_invalid_configuration) ... ok
+test_more_consumers_than_items (test_deliverable3.SynchronizationTests.test_more_consumers_than_items) ... ok
+test_single_slot_under_contention (test_deliverable3.SynchronizationTests.test_single_slot_under_contention) ... ok
+test_account_switch_and_execute_only (test_deliverable4.ShellTests.test_account_switch_and_execute_only) ... ok
+test_file_permissions_and_directory_traversal (test_deliverable4.ShellTests.test_file_permissions_and_directory_traversal) ... ok
+test_foreground_background_stop_resume_kill (test_deliverable4.ShellTests.test_foreground_background_stop_resume_kill) ... ok
+test_integrated_scheduler_memory_sync (test_deliverable4.ShellTests.test_integrated_scheduler_memory_sync) ... ok
+test_login_rejects_commands_and_closes_after_three_failures (test_deliverable4.ShellTests.test_login_rejects_commands_and_closes_after_three_failures) ... ok
+test_login_requires_terminal (test_deliverable4.ShellTests.test_login_requires_terminal) ... ok
+test_pipeline_chain_and_parser (test_deliverable4.ShellTests.test_pipeline_chain_and_parser) ... ok
+test_correct_metrics (test_scheduler.SchedulingTests.test_correct_metrics) ... ok
+test_idle_arrivals (test_scheduler.SchedulingTests.test_idle_arrivals) ... ok
+test_invalid_quantum (test_scheduler.SchedulingTests.test_invalid_quantum) ... ok
+test_priority_preempt_and_fcfs (test_scheduler.SchedulingTests.test_priority_preempt_and_fcfs) ... ok
+test_rr_early_completion (test_scheduler.SchedulingTests.test_rr_early_completion) ... ok
+test_rr_quantum_switch (test_scheduler.SchedulingTests.test_rr_quantum_switch) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.507s
+
+OK

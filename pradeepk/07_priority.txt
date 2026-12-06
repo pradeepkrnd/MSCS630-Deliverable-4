@@ -1,0 +1,30 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ schedule priority
+[t= 0.00] PREEMPTIVE PRIORITY (smaller number = higher); ties=FCFS by arrival/order
+[t= 0.00] ARRIVE P1 priority=5 -> heap
+[t= 0.00] DISPATCH P1 priority=5 remaining=6.00
+[t= 1.00] ARRIVE P2 priority=1 -> heap
+[t= 1.00] ARRIVE P3 priority=3 -> heap
+[t= 1.00] PREEMPT P1(priority=5) for P2(priority=1)
+[t= 1.00] DISPATCH P2 priority=1 remaining=2.00
+[t= 2.00] ARRIVE P4 priority=1 -> heap
+[t= 3.00] COMPLETE P2; remove from heap
+[t= 3.00] DISPATCH P4 priority=1 remaining=1.00
+[t= 4.00] COMPLETE P4; remove from heap
+[t= 4.00] DISPATCH P3 priority=3 remaining=3.00
+[t= 7.00] COMPLETE P3; remove from heap
+[t= 7.00] DISPATCH P1 priority=5 remaining=5.00
+[t=12.00] COMPLETE P1; remove from heap
+
+PID   ARR   CPU  PRI  FIRST  FINISH   WAIT   TURN  RESP
+P1     0.0   6.0    5   0.00   12.00   6.00  12.00  0.00
+P2     1.0   2.0    1   1.00    3.00   0.00   2.00  0.00
+P3     1.0   3.0    3   4.00    7.00   3.00   6.00  3.00
+P4     2.0   1.0    1   3.00    4.00   1.00   2.00  1.00
+AVERAGES: waiting=2.50 turnaround=5.50 response=1.00 simulated-time-units
+FORMULAS: turnaround=completion-arrival; waiting=turnaround-CPU; response=first-start-arrival
+pradeepk:/home/pradeepk$ exit

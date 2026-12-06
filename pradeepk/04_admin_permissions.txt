@@ -1,0 +1,27 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: admin
+Password: 
+Authenticated: admin (admin)
+Type help for commands or logout to switch accounts.
+admin:/home/admin$ cat /system/private.txt
+admin-only settings
+admin:/home/admin$ write /system/config.txt mode=maintenance
+Wrote /system/config.txt
+admin:/home/admin$ run /system/health
+System health: OK
+admin:/home/admin$ chmod 751 /system/health
+admin:/home/admin$ stat /system/health
+/system/health owner=admin mode=751 type=report
+admin:/home/admin$ logout
+Signed out.
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ cat /system/config.txt
+mode=maintenance
+pradeepk:/home/pradeepk$ cat /system/health
+ERROR: read denied for /system/health
+pradeepk:/home/pradeepk$ run /system/health
+System health: OK
+pradeepk:/home/pradeepk$ exit

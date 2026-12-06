@@ -1,0 +1,22 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ sleep 0.1
+Foreground: [1] pid=128 sleep 0.1
+[1] Done (exit 0)
+pradeepk:/home/pradeepk$ sleep 120 &
+[2] started pid=129 sleep 120
+pradeepk:/home/pradeepk$ jobs
+[2] pid=129 Running  sleep 120
+pradeepk:/home/pradeepk$ fg 2
+Foreground: [2] sleep 120
+^Z[2] Stopped  sleep 120
+pradeepk:/home/pradeepk$ bg 2
+[2] resumed in background: sleep 120
+pradeepk:/home/pradeepk$ kill 129
+[2] Terminated pid=129
+pradeepk:/home/pradeepk$ jobs
+[2] pid=129 Done (exit 137)  sleep 120
+pradeepk:/home/pradeepk$ exit

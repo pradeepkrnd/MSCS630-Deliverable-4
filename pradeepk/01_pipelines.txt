@@ -1,0 +1,15 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ ls /shared | grep txt
+notes.txt
+pradeepk:/home/pradeepk$ cat /shared/events.log | grep error | sort
+error alpha
+error zeta
+pradeepk:/home/pradeepk$ echo 'a|b' | cat | grep '|'
+a|b
+pradeepk:/home/pradeepk$ ls /shared | | sort
+ERROR: Missing command beside pipe or &
+pradeepk:/home/pradeepk$ exit

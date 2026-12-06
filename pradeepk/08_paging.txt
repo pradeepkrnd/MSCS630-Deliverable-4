@@ -1,0 +1,34 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ mem init 2 fifo
+RESET FIFO | 2 frames x 4,096 B
+pradeepk:/home/pradeepk$ mem alloc A 3
+ALLOC A: 3 virtual pages (12,288 B); demand paging
+pradeepk:/home/pradeepk$ mem access A 0 1 0 2
+FAULT A:0 -> frame 0
+FAULT A:1 -> frame 1
+HIT   A:0 -> frame 0
+FAULT A:2 -> frame 0 | FULL: evict A:0 (FIFO)
+pradeepk:/home/pradeepk$ mem free A
+FREE A: released 2 frame(s) (8,192 B)
+pradeepk:/home/pradeepk$ mem status
+FIFO | frames used 0/2 (0 B) | hits=1 faults=3 evictions=1
+  victim order: (empty)
+pradeepk:/home/pradeepk$ mem init 2 lru
+RESET LRU | 2 frames x 4,096 B
+pradeepk:/home/pradeepk$ mem alloc A 3
+ALLOC A: 3 virtual pages (12,288 B); demand paging
+pradeepk:/home/pradeepk$ mem access A 0 1 0 2
+FAULT A:0 -> frame 0
+FAULT A:1 -> frame 1
+HIT   A:0 -> frame 0
+FAULT A:2 -> frame 1 | FULL: evict A:1 (LRU)
+pradeepk:/home/pradeepk$ mem free A
+FREE A: released 2 frame(s) (8,192 B)
+pradeepk:/home/pradeepk$ mem status
+LRU | frames used 0/2 (0 B) | hits=1 faults=3 evictions=1
+  victim order: (empty)
+pradeepk:/home/pradeepk$ exit

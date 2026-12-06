@@ -1,0 +1,20 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ cat /system/config.txt
+mode=standard
+pradeepk:/home/pradeepk$ write /system/config.txt mode=maintenance
+ERROR: write denied for /system/config.txt
+pradeepk:/home/pradeepk$ cat /system/private.txt | grep admin
+ERROR: read denied for /system/private.txt
+pradeepk:/home/pradeepk$ run /system/health
+ERROR: execute denied for /system/health
+pradeepk:/home/pradeepk$ chmod 777 /system/health
+ERROR: chmod denied for /system/health
+pradeepk:/home/pradeepk$ write draft.txt working-note
+Wrote /home/pradeepk/draft.txt
+pradeepk:/home/pradeepk$ cat draft.txt
+working-note
+pradeepk:/home/pradeepk$ exit

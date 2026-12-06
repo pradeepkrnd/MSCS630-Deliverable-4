@@ -1,0 +1,31 @@
+Advanced Shell / MSCS-630 Deliverable 4
+Username: pradeepk
+Password: 
+Authenticated: pradeepk (standard)
+Type help for commands or logout to switch accounts.
+pradeepk:/home/pradeepk$ sync demo
+PRODUCER-CONSUMER | capacity=2 | producers=2 consumers=2 | items=6
+P2[228] PUT 4 | depth=1/2
+P1[227] PUT 1 | depth=2/2
+P1[227] WAIT full (no semaphore permit)
+P2[228] WAIT full (no semaphore permit)
+C2[230] GET 4 | depth=1/2
+C2[230] GET 1 | depth=0/2
+C2[230] WAIT empty (no semaphore permit)
+P1[227] PUT 2 | depth=1/2
+P1[227] PUT 3 | depth=2/2
+C2[230] GET 2 | depth=1/2
+C2[230] GET 3 | depth=0/2
+C2[230] WAIT empty (no semaphore permit)
+P2[228] PUT 5 | depth=1/2
+P2[228] PUT 6 | depth=2/2
+C2[230] GET 5 | depth=1/2
+C2[230] GET 6 | depth=0/2
+C2[230] WAIT empty (no semaphore permit)
+C1[229] WAIT empty (no semaphore permit)
+shell PUT STOP | depth=1/2
+shell PUT STOP | depth=2/2
+C2[230] GET STOP | depth=1/2
+C1[229] GET STOP | depth=0/2
+VERIFY PASS | delivered=6/6 exactly once | peak=2/2 | final depth=0
+pradeepk:/home/pradeepk$ exit
